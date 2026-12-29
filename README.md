@@ -23,3 +23,8 @@ ai10xbusiness@gmail.com
 
 ## No guarantee
 This system does not guarantee views, sponsorships, sales, or income. Results depend on your niche, content, and effort.
+
+
+## Get Full Version
+
+[![Get Full Version](https://img.shields.io/badge/Get%20Full%20Version-Ballwool-brightgreen?style=for-the-badge)](https://ballwool.com/products/572310?1p=1PAFB0C9)
